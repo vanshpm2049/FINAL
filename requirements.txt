@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+folium
+streamlit-folium
+plotly
+matplotlib
+pydeck
+branca
+jinja2
